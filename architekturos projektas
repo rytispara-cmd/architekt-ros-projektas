@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<title>Architektūra kaip technologijų, visuomenės ir tvarumo veidrodis</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background: #34495e;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+section {
+    padding: 20px;
+    margin: 10px;
+    background: white;
+    border-radius: 10px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2c3e50;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Architektūra kaip technologijų, visuomenės ir tvarumo veidrodis</h1>
+<p>Interaktyvus projektas</p>
+</header>
+
+<nav>
+<a href="#ww1">Po Pirmojo karo</a>
+<a href="#ww2">Po Antrojo karo</a>
+<a href="#modern">Šiandien</a>
+<a href="#compare">Palyginimas</a>
+<a href="#contact">Kontaktai</a>
+</nav>
+
+<section id="ww1">
+<h2>1. Architektūra po Pirmojo pasaulinio karo</h2>
+<p><b>Stilius:</b> Funkcionalizmas, paprastumas</p>
+<p><b>Medžiagos:</b> Plytos, betonas</p>
+<p><b>Technologijos:</b> Pradinis centralinis šildymas, elektra</p>
+<p><b>Poveikis:</b> Atstatymas po karo, taupumas</p>
+</section>
+
+<section id="ww2">
+<h2>2. Architektūra po Antrojo pasaulinio karo</h2>
+<p><b>Masinė statyba:</b> Daugiabučiai, blokiniai namai</p>
+<p><b>Sovietmetis:</b> Standartizacija, funkcionalumas</p>
+<p><b>Technologijos:</b> Centralizuotas šildymas, tipiniai projektai</p>
+</section>
+
+<section id="modern">
+<h2>3. Šiuolaikinė architektūra</h2>
+<p><b>Tvarumas:</b> Saulės energija, žalieji pastatai</p>
+<p><b>Inovacijos:</b> Išmanūs namai</p>
+<p><b>Medžiagos:</b> Stiklas, plienas, ekologiškos medžiagos</p>
+</section>
+
+<section id="compare">
+<h2>4. Laikotarpių palyginimas</h2>
+<ul>
+<li><b>Stilius:</b> nuo paprasto → modernaus</li>
+<li><b>Technologijos:</b> nuo minimalių → išmanių</li>
+<li><b>Žmogaus poreikiai:</b> išgyvenimas → komfortas</li>
+<li><b>Tvarumas:</b> beveik nebuvo → labai svarbus</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Kontaktai</h2>
+<p>Autoriai: (įrašyk savo vardus)</p>
+<p>Klasė: (įrašyk)</p>
+<p>Mokykla: (įrašyk)</p>
+
+<h3>Refleksija</h3>
+<p>Sužinojome, kaip architektūra keitėsi dėl technologijų ir visuomenės poreikių. Tai svarbu, nes šiandien kuriame tvaresnę ateitį.</p>
+</section>
+
+<footer>
+<p>© 2026 Projektas</p>
+</footer>
+
+</body>
+</html>
